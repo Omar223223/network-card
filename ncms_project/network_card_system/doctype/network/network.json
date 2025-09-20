@@ -1,0 +1,76 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:network_name",
+ "creation": "2025-09-15 13:04:10.866200",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "network_name",
+  "description",
+  "main_network_admin",
+  "status"
+ ],
+ "fields": [
+  {
+   "description": "\u0627\u0633\u0645 \u0627\u0644\u0634\u0628\u0643\u0629 \u0627\u0644\u062a\u064a \u062a\u0631\u064a\u062f \u0627\u0636\u0627\u0641\u062a\u0647\u0627 \u0648\u064a\u062c\u0628 \u0627\u0646 \u064a\u0643\u0648\u0646 \u0641\u0631\u064a\u062f\u0627",
+   "fieldname": "network_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "\u0627\u0633\u0645 \u0627\u0644\u0634\u0628\u0643\u0629",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "\u0648\u0635\u0641 \u062a\u0641\u0635\u064a\u0644\u064a \u0644\u0644\u0634\u0628\u0643\u0629",
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "\u0648\u0635\u0641 \u0627\u0644\u0634\u0628\u0643\u0629"
+  },
+  {
+   "default": "Active",
+   "description": "\u064a\u062d\u062f\u062f \u0645\u0627 \u0627\u0630\u0627 \u0643\u0627\u0646\u062a \u0627\u0644\u0634\u0628\u0643\u0629 \u0646\u0634\u0637\u0629 \u0627\u0645 \u063a\u064a\u0631 \u0646\u0634\u0637\u0629",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "\u062d\u0627\u0644\u0629 \u0627\u0644\u0634\u0628\u0643\u0629",
+   "options": "Active\nInactive",
+   "reqd": 1
+  },
+  {
+   "fieldname": "main_network_admin",
+   "fieldtype": "Link",
+   "label": "\u0627\u0644\u0645\u0633\u0624\u0648\u0644 \u0627\u0644\u0631\u0626\u064a\u0633\u064a \u0644\u0644\u0634\u0628\u0643\u0629",
+   "options": "Network Admin",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-18 10:24:21.911585",
+ "modified_by": "Administrator",
+ "module": "Network Card System",
+ "name": "Network",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

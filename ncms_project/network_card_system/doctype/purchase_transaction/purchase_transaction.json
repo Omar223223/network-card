@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-09-18 11:34:36.685246",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_q3ph",
+  "naming_series",
+  "customer_name",
+  "customer_phone",
+  "internet_card",
+  "payment_method",
+  "amount_paid",
+  "transaction_date",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_q3ph",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "TRN-.YYYY.-",
+   "description": "Naming_series",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "\u0633\u0644\u0633\u0644\u0629 \u0627\u0644\u062a\u0633\u0645\u064a\u0629",
+   "options": "TRN-.YYYY.-\nTRN-",
+   "reqd": 1
+  },
+  {
+   "description": "\u0627\u0633\u0645 \u0627\u0644\u0639\u0645\u064a\u0644 \u0627\u0644\u0630\u064a \u0633\u0648\u0641 \u064a\u0634\u062a\u0631\u064a",
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "label": "\u0627\u0644\u0639\u0645\u064a\u0644",
+   "reqd": 1
+  },
+  {
+   "description": "\u0631\u0642\u0645 \u0627\u0644\u0639\u0645\u064a\u0644",
+   "fieldname": "customer_phone",
+   "fieldtype": "Data",
+   "label": "\u0631\u0642\u0645 \u0647\u0627\u062a\u0641 \u0627\u0644\u0639\u0645\u064a\u0644",
+   "reqd": 1
+  },
+  {
+   "description": "\u0627\u0644\u0628\u0637\u0627\u0642\u0629 \u0627\u0644\u062a\u064a \u0633\u0648\u0641 \u064a\u0634\u062a\u0631\u064a \u0627\u0644\u0639\u0645\u064a\u0644",
+   "fieldname": "internet_card",
+   "fieldtype": "Link",
+   "label": "\u0627\u0644\u0628\u0637\u0627\u0642\u0629 \u0627\u0644\u0645\u0634\u062a\u0631\u0627\u0629",
+   "options": "Internet Card",
+   "reqd": 1
+  },
+  {
+   "description": "\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u062f\u0641\u0639 \u0627\u0644\u062a\u064a \u0633\u0648\u0641 \u064a\u062f\u0641\u0639\u0647\u0627 \u0627\u0644\u0639\u0645\u064a\u0644",
+   "fieldname": "payment_method",
+   "fieldtype": "Link",
+   "label": "\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u062f\u0641\u0639",
+   "options": "Payment Method",
+   "reqd": 1
+  },
+  {
+   "description": "\u0627\u0644\u0645\u0628\u0644\u063a \u0627\u0644\u0630\u064a \u0633\u0648\u0641 \u064a\u062f\u0641\u0639\u0647 \u0627\u0644\u0639\u0645\u064a\u0644",
+   "fieldname": "amount_paid",
+   "fieldtype": "Currency",
+   "label": "\u0627\u0644\u0645\u0628\u0644\u063a \u0627\u0644\u0645\u062f\u0641\u0648\u0639",
+   "reqd": 1
+  },
+  {
+   "default": "now",
+   "description": "\u062a\u0627\u0631\u064a\u062e \u0639\u0645\u0644\u064a\u0629 \u0627\u0644\u062f\u0641\u0639",
+   "fieldname": "transaction_date",
+   "fieldtype": "Datetime",
+   "label": "\u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0639\u0645\u0644\u064a\u0629",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "default": "Pending",
+   "description": "\u062d\u0627\u0644\u0629 \u0627\u0644\u062f\u0641\u0639",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "\u062d\u0627\u0644\u0629 \u0627\u0644\u0639\u0645\u0644\u064a\u0629",
+   "options": "Pending\nCompleted\nFailed",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-18 11:54:07.447756",
+ "modified_by": "Administrator",
+ "module": "Network Card System",
+ "name": "Purchase Transaction",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
